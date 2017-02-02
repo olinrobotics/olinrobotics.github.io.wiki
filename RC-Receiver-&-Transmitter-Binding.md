@@ -20,7 +20,7 @@ This is the list of transmitters that are currently in use by the Olin Intellige
 
 ## [Spektrum DX8 8 Channel Transmitter](http://www.spektrumrc.com/Products/Default.aspx?ProdId=SPM8800)
 
-![Transmitter](../images/Spektrum.png)
+![Transmitter](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/Spektrum.png?raw=true)
 
 While holding down the [click wheel](../images/click_wheel.png) on the transmitter, turn on the power switch.
 
