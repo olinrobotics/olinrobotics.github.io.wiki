@@ -33,7 +33,7 @@ Turn on your vehicle and connect to it via Mission Planner.
 
 In Mission Planner, click on Initial Setup, Mandatory Hardware, then on RC Calibration. Under "Spektrum Bind," click on the binding button that matches your current [RC receiver](https://raw.githubusercontent.com/olinrobotics/olinrobotics.github.io/master/images/Receiver.jpg).
 
-![Binding](../images/binding.png)
+![Binding](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/binding.png?raw=true)
 
 [*Click here for a larger image.*](https://raw.githubusercontent.com/olinrobotics/olinrobotics.github.io/master/images/binding.png)
 
