@@ -70,7 +70,7 @@ To fly in Loiter or Auto Mode, or drive in Hold or Auto Mode, you will need...
 
 Use of a [Buzzer](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/Speaker.jpg?raw=true) and [Telemetry equipment](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/Telem.jpg?raw=true) is optional, but highly encouraged, as they make debugging a lot easier (and safer!)
 
-[Click here for information on changing your Telemetry Net ID](https://olinrobotics.github.io/net_ids)
+[Click here for information on changing your Telemetry Net ID](https://github.com/olinrobotics/documentation/wiki/Telemetry-Net-IDs)
 
 ## Installing the Firmware
 
