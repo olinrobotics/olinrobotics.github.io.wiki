@@ -12,7 +12,7 @@ This is the list of transmitters that are currently in use by the Olin Intellige
 
 ## [Spektrum DX5e Transmitter](http://www.spektrumrc.com/Products/Default.aspx?ProdId=SPM5500)
 
-![DX5e](../images/DX5e.png)
+![DX5e](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/DX5e.png?raw=true)
 
 ## [Spectrum DX7 Transmitter](http://www.bladehelis.com/Products/Support.aspx?ProdID=SPM27201)
 
