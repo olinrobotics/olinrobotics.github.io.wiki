@@ -15,5 +15,5 @@ There were a couple of places we had to go to setup the Odroid:
  * Check the connected display interface (VGA, DVI, etc.) and match it in 'boot.ini'
 
 * After flashing the SD card, insert it in the Odroid and power it up. If everything worked correctly, both the red power light and the blue status light will light up within a few seconds.
-
+----
 Last updated: Connor Novak, February 23, 2016
