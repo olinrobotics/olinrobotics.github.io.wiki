@@ -11,5 +11,9 @@ There were a couple of places we had to go to setup the Odroid:
 * If you are having problems, make sure the card has the label you think it has. Every time I have flashed an SD card, it has been in `/dev/sdx` (where x is whatever the next letter is after your hard drives)
 
 * After following these instructions, we had to edit the `boot.ini` file to set the resolution of the connected display before we could see the image (instructions for editing the file are in comments in the file)
+- Check the connected display resolution and match it in 'boot.ini'
+- Check the connected display interface (VGA, DVI, etc.) and match it in 'boot.ini'
 
 * After flashing the SD card, insert it in the Odroid and power it up. If everything worked correctly, both the red power light and the blue status light will light up within a few seconds.
+
+Last updated: Connor Novak, February 23, 2016
