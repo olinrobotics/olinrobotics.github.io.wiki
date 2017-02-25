@@ -7,11 +7,11 @@ Let’s start with the basics.
 
 ## Step by step: How to save your files on Github
 
-1. [git clone](https://git-scm.com/docs/git-clone): (Only for your first time using this repository) Copies the specified repository to your computer. 
+1. [git clone](https://git-scm.com/docs/git-clone): (Only use this command the first time you want to access a repository) Copies the specified repository to your computer. 
 
     1. `git clone <insert repository URL here>`
 
-    2. ![git_clone](images/github_tut/git_visual_Page_1.png)
+    2. ![git_clone](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/github_tut/git_visual_Page_1.png)
 
 2. [git pull](https://git-scm.com/docs/git-pull): Updates your local copy of the repository, on your computer.
 
@@ -19,7 +19,7 @@ Let’s start with the basics.
 
     2. Pulling specific branch: ’git pull origin <remote branchname>’
 
-    3. ![git_pull](images/github_tut/git_visual_Page_3.png)
+    3. ![git_pull](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/github_tut/git_visual_Page_3.png)
 
 3. [git add](https://git-scm.com/docs/git-add): Adds <filename’s> contents to the index of files being pushed to Github.
 
@@ -29,7 +29,7 @@ Let’s start with the basics.
 
     1. Command: `git commit`
 
-    2. ![git_add_commit](/images/github_tut/git_visual_Page_5.png)
+    2. ![git_add_commit](https://github.com/olinrobotics/olinrobotics.github.io/blob/master//images/github_tut/git_visual_Page_5.png)
 
 5. [git push](https://git-scm.com/docs/git-push): Updates all remote repositories based on the files that were commited
 
@@ -37,13 +37,13 @@ Let’s start with the basics.
 
     2. Specific branch: `git push < remote_repository_name > < branch_name >
 
-    3. ![git_push](/images/github_tut/git_visual_Page_7.png)
+    3. ![git_push](https://github.com/olinrobotics/olinrobotics.github.io/blob/master//images/github_tut/git_visual_Page_7.png)
 
 6. Git pull request: Lets the repository owner know that they should merge your changes with the master branch
 
     1. How to make a pull request: [https://help.github.com/articles/creating-a-pull-request/](https://help.github.com/articles/creating-a-pull-request/)
 
-    2. ![git_pullrequest](/images/github_tut/git_visual_Page_8.png)
+    2. ![git_pullrequest](https://github.com/olinrobotics/olinrobotics.github.io/blob/master//images/github_tut/git_visual_Page_8.png)
 
 ## How to push a file to Github (short version):
 
