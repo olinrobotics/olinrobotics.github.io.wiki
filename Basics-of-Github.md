@@ -57,11 +57,15 @@ Let’s start with the basics.
 
 1. [git branch](https://git-scm.com/docs/git-branch): Creates a new branch, or version of the code, by duplicating your current pushed version of the code. You can now work off of the code in the new branch and implement different functionality.
 
+    1. ![git_branch](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/github_tut/git_visual_Page_2.png)
+
 2. [git stash](https://git-scm.com/docs/git-stash): Saves your currently commited, but not pushed, files in a “stash,” where they can later be accessed if needed. “Git Stash Apply” reverses this process.
 
     1. `git stash < stash_name >`
 
     2. `git stash apply < stash_name >`
+
+    3. ![git_stash](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/github_tut/git_visual_Page_6.png)
 
 3. [git status](https://git-scm.com/docs/git-status): Tells you what files are currently commited and will be pushed to Github.
 
