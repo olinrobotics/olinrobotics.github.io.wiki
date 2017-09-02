@@ -13,7 +13,7 @@ If you found any online documents helpful, link them using the link button in th
 If you have taken or could take images that are useful for understanding your work, follow these steps.
   - 1a. Clone the respective repository, place image file in images folder, commit, and push.
   - 1b. Navigate to the [images folder](https://github.com/olinrobotics/olinrobotics.github.io/tree/master/images) of the repository and use the "Upload Files" button to upload your image file.
-  - 2a. Use the image icon in the toolbar, or use this syntax to put the image into your markdown file: `![free willie image caption]https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/minion.png)` <br />
+  - 2a. Use the image icon in the toolbar, or use this syntax to put the image into your markdown file: `![minion image caption]https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/minion.png)` <br />
 ![*gasp* You found the super secret text!](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/minion.png)
   - 2b. To resize the image, instead use this syntax and replace '200' with the desired image width.
 `<img src="https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/minion.png" width="200">`
