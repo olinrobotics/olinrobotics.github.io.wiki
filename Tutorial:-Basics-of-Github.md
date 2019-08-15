@@ -3,6 +3,8 @@
 According to Wikipedia, Github is a "web based version control repository."
 In simple English, that means that Github is an online service that allows you to track and merge changes you and your teammates have made to your work. Github also allows you to do lots of other cool things, like host websites, make a Trello-like project board, and write documentation on your work.
 
+Please note, Git is a distributed version control tool that can manage a development project's source code history, while GitHub is a cloud-based platform built around the Git tool. Git is a tool a developer installs locally on their computer, while GitHub is an online service that stores code pushed to it from computers running the Git tool. (theserverside.com)
+
 Let’s start with the basics.
 
 ## Step by step: How to save your files on Github
