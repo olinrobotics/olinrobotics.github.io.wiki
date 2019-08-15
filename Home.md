@@ -5,7 +5,7 @@ This wiki includes documentation for resources and tools that affect all of the 
 For project specific resources, see:
 * [Multirotors Project Group](https://github.com/olinrobotics/Multirotors)
 * [LavaBot, Collaborative Ground-Air Vehicles](https://github.com/olinrobotics/Lavabot)
-* [HIRo, Eusocial Robotics](https://github.com/olinrobotics/edwin)
+* [HIRo, Eusocial Robotics](https://github.com/olinrobotics/hiro)
 * [ORCAS, Olin Robotic Collaborative Autonomous Submersibles](https://github.com/olinrobotics/orcas)
 * [Ground Vehicles](https://github.com/olinrobotics/Winston_tractor)
 
